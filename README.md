@@ -22,6 +22,7 @@
 
 
 ## Geodesy, geomatics, cartography journals
+- [**American Journal of Geospatial Technology**](https://journals.e-palli.com/home/index.php/ajgt)
 - [**Acta Geodaetica et Geophysica**](https://link.springer.com/journal/40328)
 - [**Acta Geodaetica et Cartographica Sinica**](http://xb.chinasmp.com/EN/1001-1595/home.shtml)
 - [**Advances in Geodesy and Geoinformation**](https://journals.pan.pl/agg)
@@ -39,8 +40,9 @@
 - [**Geodetski vestnik**](http://geodetski-vestnik.com/en/)
 - [**Geomatica**](https://www.sciencedirect.com/journal/geomatica/)
 - [**Geomatica**](https://cdnsciencepub.com/journal/geomat)
-- [**Geomatics and Enivronmental Engineering**](https://www.gaee.agh.edu.pl/index.php/gaee/index)
+- [**Geomatics and Environmental Engineering**](https://www.gaee.agh.edu.pl/index.php/gaee/index)
 - [**Geomatics**](https://www.mdpi.com/journal/Geomatics)
+- [**Geomatics Landmanagement and Landscape**](https://gll.urk.edu.pl/)
 - [**Geospatial Information Science**](https://www.tandfonline.com/journals/tgsi20)
 - [**International Association of Geodesy Symposia**](https://www.springer.com/series/1345)
 - [**International Journal of Engineering and Geosciences**](https://dergipark.org.tr/en/pub/ijeg)
@@ -52,6 +54,7 @@
 - [**Journal of Geodetic Science**](http://www.degruyter.com/view/j/jogs)
 - [**Journal of Geomatics**](https://isgindia.org/journal-of-geomatics/)
 - [**Journal of Surveying Engineering**](https://ascelibrary.org/journal/jsued2)
+- [**Journal of Spatial Information Science**](https://josis.org/index.php/josis)
 - [**Marine Geodesy**](https://www.tandfonline.com/toc/umgd20/current)
 - [**Nova Geodesia**](https://www.novageodesia.ro/index.php/ng)
 - [**Studia Geophysica et Geodaetica**](https://www.springer.com/journal/11200)
@@ -60,16 +63,20 @@
 - [**South African Journal of Geomatics**](https://www.ajol.info/index.php/sajg)
 - [**Survey Review**](https://www.tandfonline.com/toc/ysre20/current)
 - [**Surveying and Land Information Science**](https://www.ingentaconnect.com/content/1559-7202)
+- [**The Cartographic Journal**](https://www.tandfonline.com/journals/ycaj20)
 
 ## Photogrammetry and Remote sensing journals
+
 - [**Canadian Journal of Remote Sensing**](https://www.tandfonline.com/journals/ujrs20)
 - [**PFG – Journal of Photogrammetry, Remote Sensing and Geoinformation Science**](https://link.springer.com/journal/41064)
+- [**IEEE Geoscience and Remote Sensing Magazine**](https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6245518)
 - [**Journal of Remote Sensing**](https://spj.science.org/journal/remotesensing)
 - [**The Photogrammetric Record**](https://onlinelibrary.wiley.com/journal/14779730)
+- [**The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences**](https://www.isprs.org/publications/archives.aspx)
 - [**Photogrammetric Journal Of Finland**](https://foto.aalto.fi/seura/pjf.html)
 - [**Virtual Worlds**](https://www.mdpi.com/journal/virtualworlds)
 - [**Photogrammetric Engineering and Remote Sensing**](http://www.asprs.org/Photogrammetric-Engineering-and-Remote-Sensing/PE-RS-Journals.html)
-- [**Remote Sensing Environment**](https://www.journals.elsevier.com/remote-sensing-of-environment)
+- [**Remote Sensing of Environment**](https://www.journals.elsevier.com/remote-sensing-of-environment)
 - [**Remote Sensing Letters**](http://www.tandfonline.com/toc/trsl20/current)
 - [**Remote Sensing**](https://www.mdpi.com/journal/remotesensing)
 
@@ -103,7 +110,7 @@
 - [**Advances in Space Research**](https://www.journals.elsevier.com/advances-in-space-research)
 - [**Applied Sciences**](https://www.mdpi.com/journal/applsci)
 - [**Arabian Journal of Geosciences**](http://www.springer.com/earth+sciences+and+geography/journal/12517/PSE)
-- [**Automation in construction**](https://www.sciencedirect.com/journal/automation-in-constructionapp)
+- [**Automation in Construction**](https://www.sciencedirect.com/journal/automation-in-constructionapp)
 - [**Bollettino di Geofisica Teorica ed Applicata**](http://www3.ogs.trieste.it/bgta/about.php)
 - [**Canadian Geotechnical Journal**](http://www.nrcresearchpress.com/journal/cgj)
 - [**Canadian Journal of Earth Sciences**](http://www.nrcresearchpress.com/page/cjes/)
@@ -201,7 +208,14 @@
 - [**Transactions in GIS**](https://onlinelibrary.wiley.com/journal/14679671)
 - [**Water Resources Research**](https://agupubs.onlinelibrary.wiley.com/journal/19447973)
 
+## Civil engineering and construction
+
+- [Automation in Construction](https://www.sciencedirect.com/journal/automation-in-construction)
+- [Journal of Information Technology in Construction](https://www.itcon.org/)
 
 ## Comparable lists of journals
+- [**OOIR Journal Rankings**](https://ooir.org/journals.php?field=Engineering&category=Remote+Sensing&metric=papers#)
 - [**Open Access Geodesy Journals**](https://oa.mg/journals/open-access-geodesy-journals)
 - [**Register : Geodetic journals**](http://www.in-dubio-pro-geo.de/index.php?file=register/journals)
+- [**University of Michigan**](https://guides.lib.umich.edu/c.php?g=282824&p=1884530)
+- [**ISPRS Journals and Magazines of Photogrammetry, Geodesy, RS and GIS**](https://www.isprs.org/resources/related-links/related-journals/)

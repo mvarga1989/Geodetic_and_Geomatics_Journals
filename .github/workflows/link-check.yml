@@ -13,7 +13,7 @@ jobs:
   linkcheck:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Provjeri linkove
         id: lychee
@@ -24,7 +24,6 @@ jobs:
             --max-retries 2
             --timeout 30
             --accept 200,201,202,203,204,206,301,302,303,307,308,403,429
-            --exclude-mail
             --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
             './**/*.md'
           output: ./lychee/out.md

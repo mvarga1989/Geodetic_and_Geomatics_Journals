@@ -30,11 +30,11 @@
 - [**Bulletin of Geodetic Science**](http://www.scielo.br/revistas/bcg/iaboutj.htm)
 - [**Cartography and Geographic Information Science**](https://www.tandfonline.com/toc/tcag20/current)
 - [**Cartographica**](https://utpjournals.press/loi/cart)
-- [**Contributions to Geophysics and Geodesy**](https://journal.geo.sav.sk/cgg)
+- **Contributions to Geophysics and Geodesy**
 - [**Geocarto International**](http://www.tandfonline.com/action/journalInformation?show=abstractingIndexing&journalCode=tgei20)
-- [**Geodesy and Cartography**](https://journals.vilniustech.lt/index.php/GAC)
+- **Geodesy and Cartography**
 - [**Geodesy and Geodynamics**](http://www.keaipublishing.com/en/journals/geodesy-and-geodynamics/) [**Link2**](https://www.sciencedirect.com/journal/geodesy-and-geodynamics)
-- [**Geodetski glasnik**](http://www.suggsbih.ba/index.htm)
+- **Geodetski glasnik**
 - [**Geodetski list**](http://hrcak.srce.hr/geodetski-list)
 - [**Geodetski vestnik**](http://geodetski-vestnik.com/en/)
 - [**Geomatica**](https://www.sciencedirect.com/journal/geomatica/)
@@ -45,20 +45,20 @@
 - [**International Association of Geodesy Symposia**](https://www.springer.com/series/1345)
 - [**International Journal of Engineering and Geosciences**](https://dergipark.org.tr/en/pub/ijeg)
 - [**International Journal of Cartography**](https://www.tandfonline.com/journals/tica20)
-- [**Journal of Applied Geodesy**](https://www.degruyter.com/journal/key/jag/html)
+- **Journal of Applied Geodesy**
 - [**Journal of Cartography and Geographic Information- Kartographische Nachrichten**](https://link.springer.com/journal/42489)
-- [**Journal of Geodesy and Geoinformation**](http://hkmodergi.org/jgg/index.php/JGG/index)
+- **Journal of Geodesy and Geoinformation**
 - [**Journal of Geodesy**](http://link.springer.com/journal/190)
-- [**Journal of Geodetic Science**](http://www.degruyter.com/view/j/jogs)
+- **Journal of Geodetic Science**
 - [**Journal of Geomatics**](https://isgindia.org/journal-of-geomatics/)
 - [**Journal of Surveying Engineering**](https://ascelibrary.org/journal/jsued2)
 - [**Journal of Spatial Information Science**](https://josis.org/index.php/josis)
 - [**Marine Geodesy**](https://www.tandfonline.com/toc/umgd20/current)
 - [**Nova Geodesia**](https://www.novageodesia.ro/index.php/ng)
 - [**Studia Geophysica et Geodaetica**](https://www.springer.com/journal/11200)
-- [**RevCAD Journal of Geodesy and Cadastre**](http://revcad.uab.ro/index.php?pagina=-&id=1&l=en)
+- **RevCAD Journal of Geodesy and Cadastre**
 - [**Reports on Geodesy and Geoinformatics**](https://sciendo.com/journal/RGG)
-- [**South African Journal of Geomatics**](https://www.ajol.info/index.php/sajg)
+- **South African Journal of Geomatics**
 - [**Survey Review**](https://www.tandfonline.com/toc/ysre20/current)
 - [**Surveying and Land Information Science**](https://www.ingentaconnect.com/content/1559-7202)
 - [**The Cartographic Journal**](https://www.tandfonline.com/journals/ycaj20)
@@ -73,9 +73,9 @@
 - [**The Photogrammetric Record**](https://onlinelibrary.wiley.com/journal/14779730)
 - [**ISPRS Open Journal of Photogrammetry and Remote Sensing**](https://www.sciencedirect.com/journal/isprs-open-journal-of-photogrammetry-and-remote-sensing)
 - [**The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences**](https://www.isprs.org/publications/archives.aspx)
-- [**Photogrammetric Journal Of Finland**](https://foto.aalto.fi/seura/pjf.html)
+- **Photogrammetric Journal Of Finland**
 - [**Virtual Worlds**](https://www.mdpi.com/journal/virtualworlds)
-- [**Photogrammetric Engineering and Remote Sensing**](http://www.asprs.org/Photogrammetric-Engineering-and-Remote-Sensing/PE-RS-Journals.html)
+- **Photogrammetric Engineering and Remote Sensing**
 - [**Remote Sensing of Environment**](https://www.journals.elsevier.com/remote-sensing-of-environment)
 - [**Remote Sensing Letters**](http://www.tandfonline.com/toc/trsl20/current)
 - [**Remote Sensing**](https://www.mdpi.com/journal/remotesensing)
@@ -88,12 +88,12 @@
 - [**Journal of Geovisualization and Spatial Analysis**](https://link.springer.com/journal/41651)
 
 ## Geophysics
-- [**Acta Geodynamica et Geomaterialia**](https://www.irsm.cas.cz/index_en.php?page=acta_scope)
+- **Acta Geodynamica et Geomaterialia**
 - [**Acta Geophysica**](http://link.springer.com/journal/11600)
 - [**Annals of Geophysics**](http://www.annalsofgeophysics.eu/index.php/annals/index)
 - [**Applied Geophysics**](http://link.springer.com/journal/11770)
 - [**Surveys in Geophysics**](http://link.springer.com/journal/10712)
-- [**Geofizika**](http://geofizika-journal.gfz.hr/)
+- **Geofizika**
 - [**Geophysica**](http://www.geophysica.fi/index.php?action=displaypage&content=editorial_board.html)
 - [**Geophysical Journal International**](http://gji.oxfordjournals.org/)
 - [**Geophysical Prospecting**](https://onlinelibrary.wiley.com/journal/13652478)
@@ -110,7 +110,7 @@
 - [**Advances in Space Research**](https://www.journals.elsevier.com/advances-in-space-research)
 - [**Applied Sciences**](https://www.mdpi.com/journal/applsci)
 - [**Arabian Journal of Geosciences**](http://www.springer.com/earth+sciences+and+geography/journal/12517/PSE)
-- [**Bollettino di Geofisica Teorica ed Applicata**](http://www3.ogs.trieste.it/bgta/about.php)
+- **Bollettino di Geofisica Teorica ed Applicata**
 - [**Canadian Geotechnical Journal**](http://www.nrcresearchpress.com/journal/cgj)
 - [**Canadian Journal of Earth Sciences**](http://www.nrcresearchpress.com/page/cjes/)
 - [**Chinese Geographical Science**](https://www.springer.com/journal/11769)
@@ -119,7 +119,7 @@
 - [**Computational Geosciences**](https://link.springer.com/journal/10596)
 - [**Computers & Geosciences**](http://www.journals.elsevier.com/computers-and-geosciences/)
 - [**Computers, Environment and Urban Systems**](https://www.journals.elsevier.com/computers-environment-and-urban-systems/)
-- [**Croatian Journal of Forest Engineering**](http://www.crojfe.com/home)
+- **Croatian Journal of Forest Engineering**
 - [**Current Science**](http://www.currentscience.ac.in/index.php)
 - [**Earth and Planetary Physics**](http://www.eppcgs.org/)
 - [**Earth and Planetary Science Letters**](https://www.journals.elsevier.com/earth-and-planetary-science-letters)
@@ -131,7 +131,7 @@
 - [**Environmental Modelling and Software**](https://www.journals.elsevier.com/environmental-modelling-and-software)
 - [**European Journal of Remote Sensing**](https://www.tandfonline.com/journals/tejr20)
 - [**Estonian Journal of Earth Sciences**](https://kirj.ee/earthsciences/?v=1ee0bf89c5d1)
-- [**Exploration Geophysics**](http://www.publish.csiro.au/eg)
+- **Exploration Geophysics**
 - [**Frontiers in Earth Science**](https://www.frontiersin.org/journals/earth-science)
 - [**Geochemistry, Geophysics, Geosystems**](http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291525-2027)
 - [**Geoinformatica**](http://link.springer.com/journal/10707)
@@ -184,7 +184,7 @@
 - [**Measurement Techniques**](https://www.springer.com/physics/applied+%26+technical+physics/journal/11018)
 - [**Measurement**](https://www.sciencedirect.com/journal/measurement)
 - [**Near Surface Geophysics**](http://nsg.eage.org/)
-- [**Open Geosciences**](https://www.degruyter.com/journal/key/geo/html) (formerly Central European Journal of Geosciences)
+- **Open Geosciences** (formerly Central European Journal of Geosciences)
 - [**Physical Review D**](https://journals.aps.org/prd/about)
 - [**Physics and Chemistry of the Earth**](https://www.sciencedirect.com/journal/physics-and-chemistry-of-the-earth-parts-a-b-c)
 - [**Physics of the Earth and Planetary Interiors**](https://www.journals.elsevier.com/physics-of-the-earth-and-planetary-interiors)
@@ -197,7 +197,7 @@
 - [**Solid Earth Discussions**](https://www.solid-earth.net/volumes.html)
 - [**Sustainability**](https://www.mdpi.com/journal/sustainability)
 - [**Tectonophysics**](http://www.journals.elsevier.com/tectonophysics/)
-- [**Tehnički vjesnik**](http://www.tehnicki-vjesnik.com/web/public/page)
+- **Tehnički vjesnik**
 - [**Terrestrial, Atmospheric and Oceanic Sciences**](http://tao.cgu.org.tw/index.php)
 - [**Transactions in GIS**](https://onlinelibrary.wiley.com/journal/14679671)
 - [**Water Resources Research**](https://agupubs.onlinelibrary.wiley.com/journal/19447973)
@@ -209,7 +209,7 @@
 
 ## Comparable lists of journals
 - [**OOIR Journal Rankings**](https://ooir.org/journals.php?field=Engineering&category=Remote+Sensing&metric=papers#)
-- [**Open Access Geodesy Journals**](https://oa.mg/journals/open-access-geodesy-journals)
+- **Open Access Geodesy Journals**
 - [**Register : Geodetic journals**](http://www.in-dubio-pro-geo.de/index.php?file=register/journals)
 - [**University of Michigan**](https://guides.lib.umich.edu/c.php?g=282824&p=1884530)
 - [**ISPRS Journals and Magazines of Photogrammetry, Geodesy, RS and GIS**](https://www.isprs.org/resources/related-links/related-journals/)
